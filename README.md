@@ -31,7 +31,7 @@ Rubber Ducky with Arduino Pro Micro (Spanish ES / LATAM)
 
 **Wiring**
 
-<img src="MicroDucky.jpg" width=300 alt="Arduino Pro Micro with a button and a switch">
+<img src="MicroDucky-wiring.jpg" width=300 alt="Arduino Pro Micro with a button and a switch">
 
 - Layout switch:
   - Connect the switch common to Pro Micro pin `6` (configured as OUTPUT and driven LOW).
