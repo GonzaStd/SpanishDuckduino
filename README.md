@@ -5,9 +5,7 @@ Rubber Ducky with Arduino Pro Micro (Spanish ES / LATAM)
 
 **Demonstration**
 
-<video controls width="80%" src="demonstration.webm">
-  Your browser does not support the video element. Download the demo: [demonstration.webm](demonstration.webm)
-</video>
+![demonstration](demonstration.gif)
 
 **Examples**
 - Correct switch position: (`OS LAYOUT -> Spanish ES` & `SWITCH LAYOUT -> Spanish ES`)
