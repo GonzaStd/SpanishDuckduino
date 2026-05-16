@@ -5,8 +5,7 @@ Rubber Ducky with Arduino Pro Micro (Spanish ES / LATAM)
 
 **Demonstration**
 
-<video controls width="720">
-  <source src="demonstration.webm" type="video/webm">
+<video controls width="80%" src="demonstration.webm">
   Your browser does not support the video element. Download the demo: [demonstration.webm](demonstration.webm)
 </video>
 
