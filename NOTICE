@@ -1,0 +1,14 @@
+NOTICE
+======
+
+This file lists third-party components, attributions and license notes used by this project.
+
+- HID-Project — NicoHood — https://github.com/NicoHood/HID
+  - This project uses layout constants and the HID keyboard API from HID-Project. Please review its repository and license for details.
+
+License notes
+-------------
+- This project (the repository root) is licensed under the GNU General Public License v3.0 (see `LICENSE`).
+- Third-party components included or referenced may be under different licenses; their license terms continue to apply to those components.
+
+If you redistribute or modify this project, ensure you keep appropriate attribution and comply with the licenses of included third-party code.
